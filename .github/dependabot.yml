@@ -17,3 +17,6 @@ updates:
     groups:
       gradle:
         patterns: ["*"]
+    ignore:
+      # MineflayerとrunServerに合わせて版を固定する(手動で更新する)
+      - dependency-name: "io.papermc.paper:paper-api"
