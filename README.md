@@ -17,7 +17,8 @@ QRコードを1ブロックずつ壊していくデスゲームプラグイン
 
 ## 導入
 
-1. [papermc.io](https://papermc.io/downloads/paper) から Paper 26.1.2 のサーバーをダウンロード(Folia は非対応)
+1. [Paper 26.1.2 のダウンロードページ](https://fill-ui.papermc.io/projects/paper/version/26.1.2) から、一番新しいビルドのサーバー(`paper-26.1.2-<ビルド番号>.jar`)をダウンロード(Folia は非対応)
+   - 26.1.2 は最新版ではありません。[papermc.io](https://papermc.io/downloads/paper) のトップに出る版ではなく、上のページを使ってください
 2. [Releases](https://github.com/karashilys/qr-jenga/releases) から最新の `qr-jenga-<版>.jar` をダウンロード
 3. サーバーの `plugins/` フォルダに置き、サーバーを起動
 
