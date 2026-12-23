@@ -1,0 +1,23 @@
+stage:
+  file: stage.nbt
+  max-modules: 25           # 床に収まるQRの最大モジュール数
+  qr-origin: [24, 1, 24]    # 配置の角からQR中心(床の高さ)への相対座標
+  deck-spot: [0, 25, 0]     # QR中心からの相対座標(待機所のTP先)
+  turn-spot: [0, 1, 20]     # QR中心からの相対座標(手番の足場)
+  food-chest: [0, 25, -4]   # QR中心からの相対座標(待機所の食料チェスト)
+qr:
+  texts:
+    - "Pillager Outpost"
+    - "Wither Skeleton"
+    - "Netherite Pickaxe"
+    - "Enchanted Golden Apple"
+    - "Totem of Undying"
+    - "Zombified Piglin"
+    - "Heart of the Sea"
+    - "Armadillo Scute"
+    - "Ominous Trial Key"
+    - "Suspicious Stew"
+  ecc: M                    # L | M | Q | H
+game:
+  min-players: 2            # 2以上。2未満なら2として扱う
+  vote-seconds: 30          # 最初のokから、セーフで確定するまでの時間

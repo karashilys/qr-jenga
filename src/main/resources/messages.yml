@@ -1,0 +1,80 @@
+# ゲーム中に表示する文面。書式は MiniMessage(https://docs.papermc.io/adventure/minimessage/format/)。
+# 編集したら、サーバーを再起動すると反映される。消したキーは、jarの既定の文面に戻る。
+# <prefix> はどの文面でも使える(prefix キーの文面に置き換わる)。
+# 各キーで使えるタグは、キーの上のコメントに書いてある。
+
+prefix: "<gold>[QRジェンガ] </gold>"
+
+turn:
+  # <player>: 手番の人
+  self: "<prefix><yellow><player> の番です。黒いブロックを1個壊してください"
+  actionbar: "<yellow>黒いブロックを1個壊してください"
+  others: "<prefix><yellow><player> の番です"
+
+judging:
+  # <player>: 壊した人
+  broken: "<prefix><white><player> がブロックを壊しました"
+  waiting: "<gray>みんなが読んでいます…"
+  # <ok>, <ng>: 下の ok-button, ng-button
+  prompt: "<white>QRをスマホで読んでください  <ok>  <ng>"
+  ok-button: "<green><click:run_command:'/qj ok'><hover:show_text:'QRが読めた(/qj ok)'>[読めた]</hover></click>"
+  ng-button: "<red><click:run_command:'/qj ng'><hover:show_text:'QRが読めない(/qj ng)'>[読めない]</hover></click>"
+
+vote:
+  reported-ok: "<prefix><gray>『読めた』を報告しました"
+  reported-ng: "<prefix><gray>『読めない』を報告しました"
+  changed-ok: "<prefix><gray>『読めた』に変更しました"
+  changed-ng: "<prefix><gray>『読めない』に変更しました"
+  # <voted>: 投票済みの人数, <judges>: 判定者の人数
+  progress: "<aqua>投票 <voted> / <judges>"
+  not-judging: "<red>今は投票中ではありません"
+  not-participant: "<red>参加者ではありません"
+  is-breaker: "<red>直前に壊した人は投票できません"
+  players-only: "<red>プレイヤーだけが実行できます"
+
+result:
+  # <next>: 次の手番の人
+  safe: "<prefix><green>セーフ  次の手番: <next>"
+  safe-no-next: "<prefix><green>セーフ"
+  # <player>: アウトになった人
+  out: "<prefix><red><player> アウト"
+  out-title: "<red><player>"
+  out-subtitle: "<red>アウト"
+  # <player>: アウトになった人(バニラの死亡メッセージと差し替える)
+  death-message: "<player> は誤り訂正の限界を体験した"
+  match-ended: "<prefix><yellow>終了。続けるときは /qj start"
+  # <player>: 勝者
+  won: "<prefix><gold><player> の勝ち"
+  won-title: "<gold><player>"
+  won-subtitle: "<gold>勝利!"
+  no-winner: "<prefix><gray>勝者はいませんでした"
+
+game:
+  stopped: "<prefix><gray>ゲームを終了しました"
+
+create:
+  done: "<green>ステージを作成しました"
+
+item:
+  pickaxe: "<yellow>QRジェンガのツルハシ"
+
+error:
+  create-in-game: "<red>ゲーム中はステージを作れません"
+  no-stage: "<red>ステージが未作成です。/qj create で作成してください"
+  already-running: "<red>すでにゲーム中です"
+  # <count>: いまの参加者の人数, <min>: 必要な人数
+  not-enough-players: "<red>参加者が足りません(<count> / <min>人)"
+  not-started: "<red>ゲームは始まっていません"
+  not-judging: "<red>今は投票中ではありません"
+  texts-empty: "<red>qr.texts が空です"
+  # <text>: テキスト, <size>: QRの大きさ, <max>: max-modules
+  text-too-large: "<red>「<text>」は大きすぎます(<size>×<size> > max-modules <max>)"
+  # <text>: テキスト, <reason>: 理由
+  text-unencodable: "<red>「<text>」をQRにできません: <reason>"
+  # <file>: ファイル名
+  no-structure: "<red>ストラクチャーがありません: <file>"
+  # <reason>: 理由
+  structure-unreadable: "<red>ストラクチャーを読み込めません: <reason>"
+  out-of-height: "<red>ワールドの高さ範囲を超えるため、ここには配置できません"
+  # <reason>: 理由
+  qr-failed: "<red>QRを生成できません: <reason>"

@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test --test-concurrency=1",
+    "play": "node play.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0"
+  }
+}

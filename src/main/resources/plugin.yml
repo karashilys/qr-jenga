@@ -1,0 +1,10 @@
+name: QrJenga
+version: '${version}'
+main: io.github.karashilys.qrjenga.QrJengaPlugin
+api-version: '26.1'
+description: 'QRコードジェンガ。床のQRの黒を順番に壊し、誰も読めなくなったら直前に壊した人が死亡する。'
+author: karashilys
+website: https://github.com/karashilys/qr-jenga
+load: POSTWORLD
+libraries:
+  - com.google.zxing:core:3.5.3
