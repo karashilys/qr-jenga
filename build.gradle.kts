@@ -1,6 +1,6 @@
 plugins {
     java
-    id("xyz.jpenilla.run-paper") version "3.1.0"
+    id("xyz.jpenilla.run-paper") version "3.2.0"
 }
 
 group = "io.github.karashilys"
@@ -12,7 +12,7 @@ repositories {
     maven("https://repo.papermc.io/repository/maven-public/")
 }
 
-val zxing = "com.google.zxing:core:3.5.3"
+val zxing = "com.google.zxing:core:3.6.0"
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.1.2.build.+")
