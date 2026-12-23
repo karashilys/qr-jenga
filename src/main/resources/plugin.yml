@@ -7,4 +7,4 @@ author: karashilys
 website: https://github.com/karashilys/qr-jenga
 load: POSTWORLD
 libraries:
-  - com.google.zxing:core:3.5.3
+  - '${zxing}'

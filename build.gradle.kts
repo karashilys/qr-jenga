@@ -35,7 +35,7 @@ tasks {
     runServer {
         minecraftVersion("26.1.2")
     }
-    val props = mapOf("version" to project.version)
+    val props = mapOf("version" to project.version, "zxing" to zxing)
     processResources {
         inputs.properties(props)
         filesMatching("plugin.yml") { expand(props) }
