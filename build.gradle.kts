@@ -1,6 +1,6 @@
 plugins {
     java
-    id("xyz.jpenilla.run-paper") version "3.1.0"
+    id("xyz.jpenilla.run-paper") version "3.2.0"
 }
 
 group = "io.github.karashilys"
@@ -12,16 +12,16 @@ repositories {
     maven("https://repo.papermc.io/repository/maven-public/")
 }
 
-val zxing = "com.google.zxing:core:3.5.3"
+val zxing = "com.google.zxing:core:3.6.0"
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.1.2.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.277.+")
     // 実行時は plugin.yml の libraries: でMaven Centralから取得する
     compileOnly(zxing)
 
     testImplementation(zxing)
     // messages.yml の検証(MiniMessage、YamlConfiguration)に使う
-    testImplementation("io.papermc.paper:paper-api:26.1.2.build.+")
+    testImplementation("io.papermc.paper:paper-api:26.3.build.277.+")
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
